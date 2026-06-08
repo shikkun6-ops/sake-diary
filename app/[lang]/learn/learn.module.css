@@ -1,7 +1,9 @@
 .container {
+  width: 100%;
   max-width: 960px;
   margin: 0 auto;
-  padding: 32px 16px 64px;
+  padding: 32px 16px 104px;
+  overflow-wrap: anywhere;
 }
 
 .header {
@@ -18,8 +20,8 @@
 
 .title {
   margin: 0;
-  font-size: 2.1rem;
-  line-height: 1.2;
+  font-size: clamp(1.7rem, 7vw, 2.1rem);
+  line-height: 1.25;
 }
 
 .lead {
@@ -31,18 +33,24 @@
 .searchBox {
   display: flex;
   gap: 8px;
+  width: 100%;
   margin: 24px 0 18px;
 }
 
 .searchInput {
   flex: 1;
+  min-width: 0;
+  width: 100%;
   padding: 12px 14px;
   border: 1px solid #ddd;
   border-radius: 12px;
-  font-size: 1rem;
+  font-size: 16px;
+  background: #fff;
 }
 
 .searchButton {
+  flex-shrink: 0;
+  min-height: 46px;
   padding: 0 18px;
   border: none;
   border-radius: 12px;
@@ -52,21 +60,44 @@
   cursor: pointer;
 }
 
+.clearSearch {
+  display: inline-block;
+  margin: -6px 0 18px;
+  color: #6f501b;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
 .categoryNav {
   display: flex;
   gap: 8px;
+  width: 100%;
   overflow-x: auto;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
   padding-bottom: 8px;
   margin-bottom: 24px;
 }
 
+.categoryNav::-webkit-scrollbar {
+  height: 6px;
+}
+
+.categoryNav::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: #d8c9aa;
+}
+
 .category,
 .categoryActive {
+  flex: 0 0 auto;
   white-space: nowrap;
   text-decoration: none;
   padding: 8px 12px;
   border-radius: 999px;
   font-size: 0.9rem;
+  line-height: 1.3;
 }
 
 .category {
@@ -83,10 +114,13 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
+  width: 100%;
 }
 
 .card {
   display: block;
+  width: 100%;
+  min-width: 0;
   text-decoration: none;
   color: inherit;
   border: 1px solid #e6e1d8;
@@ -94,6 +128,7 @@
   padding: 18px;
   background: #fffdf8;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
+  overflow-wrap: anywhere;
 }
 
 .card:hover {
@@ -107,17 +142,20 @@
 
 .categoryLabel {
   display: inline-block;
+  max-width: 100%;
   font-size: 0.78rem;
   padding: 4px 8px;
   border-radius: 999px;
   background: #efe5cf;
   color: #6f501b;
   font-weight: 700;
+  line-height: 1.3;
 }
 
 .cardTitle {
   margin: 0 0 8px;
   font-size: 1.2rem;
+  line-height: 1.45;
 }
 
 .cardSummary {
@@ -135,49 +173,78 @@
 }
 
 .tag {
+  max-width: 100%;
   font-size: 0.78rem;
   color: #666;
   background: #f4f4f4;
   padding: 4px 8px;
   border-radius: 999px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
 }
 
 .error {
   color: #b00020;
+  line-height: 1.6;
 }
 
 .empty {
   color: #666;
   padding: 24px 0;
+  line-height: 1.6;
 }
 
 @media (max-width: 640px) {
   .container {
-    padding: 24px 14px 56px;
+    padding: 24px 12px 104px;
   }
 
-  .title {
-    font-size: 1.8rem;
+  .header {
+    margin-bottom: 20px;
+  }
+
+  .lead {
+    font-size: 0.95rem;
   }
 
   .searchBox {
     flex-direction: column;
+    margin: 22px 0 16px;
   }
 
-  .clearSearch {
-    display: inline-block;
-    margin: -6px 0 18px;
-    color: #6f501b;
-    font-size: 0.9rem;
-    font-weight: 700;
-    text-decoration: none;
-  } 
-  
   .searchButton {
+    width: 100%;
     height: 44px;
   }
 
   .grid {
     grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .card {
+    padding: 15px;
+    border-radius: 15px;
+  }
+
+  .cardTitle {
+    font-size: 1.08rem;
+  }
+
+  .cardSummary {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .category,
+  .categoryActive {
+    font-size: 0.84rem;
+    padding: 7px 10px;
   }
 }

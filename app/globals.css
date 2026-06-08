@@ -12,7 +12,22 @@
 
 html,
 body {
+  width: 100%;
+  max-width: 100%;
   min-height: 100%;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img,
+video,
+svg,
+canvas {
+  max-width: 100%;
+  height: auto;
 }
 
 body {
@@ -22,7 +37,6 @@ body {
   background: transparent;
 }
 
-/* 背景画像：少し濃く */
 body::before {
   content: "";
   position: fixed;
@@ -36,7 +50,6 @@ body::before {
   pointer-events: none;
 }
 
-/* 白オーバーレイ：少し薄く */
 body::after {
   content: "";
   position: fixed;
@@ -50,4 +63,14 @@ main {
   position: relative;
   z-index: 1;
   background: transparent;
+  width: 100%;
+  max-width: 100%;
+}
+
+input,
+textarea,
+select,
+button {
+  max-width: 100%;
+  font-size: 16px;
 }

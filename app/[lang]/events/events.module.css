@@ -1,7 +1,8 @@
 .page {
+  width: 100%;
   max-width: 720px;
   margin: 0 auto;
-  padding: 24px 16px 48px;
+  padding: 24px 16px 96px;
 }
 
 .header {
@@ -10,41 +11,45 @@
 
 .title {
   margin: 0 0 6px;
-  font-size: 2rem;
+  font-size: clamp(1.6rem, 7vw, 2rem);
+  line-height: 1.25;
 }
 
 .lead {
   margin: 0;
   color: #727171;
   font-size: 0.95rem;
+  line-height: 1.6;
 }
 
-/* 空状態 */
 .empty {
   padding: 16px;
   border-radius: 10px;
-  background: rgba(255,255,255,0.92);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(4px);
   border: 1px solid #eee;
+  line-height: 1.6;
 }
 
-/* リスト */
 .list {
   display: grid;
   gap: 16px;
+  width: 100%;
 }
 
-/* カード */
 .card {
   display: block;
+  width: 100%;
+  min-width: 0;
   padding: 18px;
   border-radius: 16px;
-  background: rgba(255,255,255,0.92);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(4px);
   border: 1px solid #ddd;
   text-decoration: none;
   color: inherit;
   transition: 0.15s;
+  overflow-wrap: anywhere;
 }
 
 .card:hover {
@@ -52,39 +57,44 @@
   border-color: #bbb;
 }
 
-/* 日付 */
 .date {
   font-size: 0.8rem;
   color: #888;
   margin-bottom: 6px;
 }
 
-/* タイトル */
 .cardTitle {
   margin: 0 0 8px;
   font-size: 1.2rem;
   line-height: 1.4;
 }
 
-/* 会場 */
 .venue {
   font-size: 0.9rem;
   color: #555;
   margin-bottom: 6px;
+  line-height: 1.5;
 }
 
-/* 説明 */
 .desc {
   margin: 0;
   font-size: 0.9rem;
   color: #444;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
-/* スマホ最適化 */
 @media (max-width: 480px) {
+  .page {
+    padding: 18px 12px 96px;
+  }
+
+  .header {
+    margin-bottom: 18px;
+  }
+
   .card {
-    padding: 16px;
+    padding: 15px;
+    border-radius: 14px;
   }
 
   .cardTitle {

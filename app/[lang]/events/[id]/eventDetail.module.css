@@ -1,26 +1,30 @@
 .page {
+  width: 100%;
   max-width: 720px;
   margin: 0 auto;
-  padding: 24px 16px 56px;
+  padding: 24px 16px 104px;
 }
 
 .eventHeader {
+  width: 100%;
   padding: 24px 18px;
   margin-bottom: 28px;
   border-radius: 28px;
   background: #f8cbcb;
   text-align: center;
+  overflow-wrap: anywhere;
 }
 
 .date {
   margin: 0 0 8px;
   font-size: 1rem;
   color: #222;
+  line-height: 1.5;
 }
 
 .title {
   margin: 0;
-  font-size: clamp(1.8rem, 7vw, 3rem);
+  font-size: clamp(1.55rem, 7vw, 3rem);
   font-weight: 400;
   line-height: 1.35;
 }
@@ -29,6 +33,7 @@
   margin: 12px 0 0;
   font-size: 1rem;
   color: #333;
+  line-height: 1.5;
 }
 
 .description {
@@ -45,7 +50,8 @@
 
 .sectionTitle {
   margin: 0 0 14px;
-  font-size: 1.4rem;
+  font-size: 1.35rem;
+  line-height: 1.4;
 }
 
 .empty {
@@ -54,14 +60,18 @@
   border: 1px solid #e5e5e5;
   background: #fafafa;
   color: #555;
+  line-height: 1.6;
 }
 
 .sakeList {
   display: grid;
   gap: 14px;
+  width: 100%;
 }
 
 .sakeCard {
+  width: 100%;
+  min-width: 0;
   border: 1px solid #ddd;
   border-radius: 18px;
   background: #fff;
@@ -70,7 +80,7 @@
 
 .sakeMain {
   display: grid;
-  grid-template-columns: 48px 1fr;
+  grid-template-columns: 48px minmax(0, 1fr);
   gap: 14px;
   padding: 16px;
   color: inherit;
@@ -88,6 +98,7 @@
   justify-content: center;
   font-size: 1.15rem;
   font-weight: 700;
+  flex-shrink: 0;
 }
 
 .sakeBody {
@@ -96,20 +107,23 @@
 
 .sakeName {
   margin: 0 0 6px;
-  font-size: 1.25rem;
+  font-size: 1.22rem;
   line-height: 1.4;
+  overflow-wrap: anywhere;
 }
 
 .sakeType {
   margin: 0 0 4px;
   color: #555;
   font-size: 0.95rem;
+  line-height: 1.5;
 }
 
 .breweryName {
   margin: 0;
   color: #777;
   font-size: 0.9rem;
+  line-height: 1.5;
 }
 
 .note {
@@ -120,6 +134,7 @@
   color: #444;
   font-size: 0.9rem;
   line-height: 1.6;
+  overflow-wrap: anywhere;
 }
 
 .breweryLink {
@@ -130,6 +145,8 @@
   color: #333;
   text-decoration: none;
   font-size: 0.9rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
 }
 
 .footerNav {
@@ -144,16 +161,21 @@
 
 @media (max-width: 520px) {
   .page {
-    padding: 20px 14px 48px;
+    padding: 18px 12px 104px;
   }
 
   .eventHeader {
-    border-radius: 24px;
-    padding: 22px 16px;
+    border-radius: 22px;
+    padding: 20px 14px;
+    margin-bottom: 22px;
+  }
+
+  .sectionTitle {
+    font-size: 1.2rem;
   }
 
   .sakeMain {
-    grid-template-columns: 42px 1fr;
+    grid-template-columns: 42px minmax(0, 1fr);
     gap: 12px;
     padding: 14px;
   }
@@ -165,6 +187,10 @@
   }
 
   .sakeName {
-    font-size: 1.1rem;
+    font-size: 1.08rem;
+  }
+
+  .note {
+    font-size: 0.86rem;
   }
 }
