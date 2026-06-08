@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fffaf5;
+  --foreground: #1a1a1a;
+
+  --sake-pink: #f8cfd8;
+  --sake-pink-strong: #e8a6ad;
+  --sake-pink-soft: #fde9e9;
+  --sake-border: #f0b8bd;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  color: var(--foreground);
+  background: transparent;
+}
+
+/* 背景画像：少し濃く */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("/images/shusei.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.45;
+  z-index: -2;
+  pointer-events: none;
+}
+
+/* 白オーバーレイ：少し薄く */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.65);
+  z-index: -1;
+  pointer-events: none;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+}

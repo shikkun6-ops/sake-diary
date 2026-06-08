@@ -1,0 +1,126 @@
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px 56px;
+}
+
+.backArea {
+  margin-bottom: 20px;
+}
+
+.backLink {
+  color: #555;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  padding: 24px;
+  border-radius: 20px;
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  margin-bottom: 28px;
+}
+
+.kicker {
+  margin: 0 0 8px;
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #b45309;
+  font-weight: 700;
+}
+
+.title {
+  margin: 0 0 12px;
+  font-size: 1.8rem;
+  line-height: 1.4;
+}
+
+.address {
+  margin: 0;
+  color: #444;
+  line-height: 1.7;
+}
+
+.muted {
+  color: #777;
+  line-height: 1.7;
+}
+
+.section {
+  margin-top: 28px;
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  margin: 0 0 16px;
+}
+
+.sakeList {
+  display: grid;
+  gap: 12px;
+}
+
+.sakeCard {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 16px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  text-decoration: none;
+  color: inherit;
+}
+
+.sakeCard:hover {
+  background: #fafafa;
+}
+
+.sakeName {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+}
+
+.typeLabel {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  color: #b45309;
+  font-weight: 700;
+}
+
+.description {
+  margin: 0;
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.arrow {
+  align-self: center;
+  color: #999;
+}
+
+.urlArea {
+  margin-top: 16px;
+}
+
+.urlLink {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #92400e;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.urlLink:hover {
+  opacity: 0.85;
+}

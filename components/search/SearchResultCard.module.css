@@ -1,0 +1,89 @@
+.card {
+  padding: 16px;
+  border: 1px solid #e3d8d1;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sakeName {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.link {
+  color: #2f1f1b;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.badge {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #2f1f1b;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.brewery {
+  margin: 8px 0 0;
+  color: #5a463f;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.address {
+  margin: 4px 0 0;
+  color: #777;
+  font-size: 0.88rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.rating,
+.repeat {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #f7f2ef;
+  color: #4a332c;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.noteBox {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f7f3ea;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.noteTitle {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.noteBox p {
+  margin: 4px 0;
+}

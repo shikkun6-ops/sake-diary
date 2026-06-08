@@ -1,0 +1,183 @@
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 32px 16px 64px;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.kicker {
+  margin: 0 0 6px;
+  font-size: 0.85rem;
+  color: #8a6a2f;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.title {
+  margin: 0;
+  font-size: 2.1rem;
+  line-height: 1.2;
+}
+
+.lead {
+  margin: 10px 0 0;
+  color: #555;
+  line-height: 1.7;
+}
+
+.searchBox {
+  display: flex;
+  gap: 8px;
+  margin: 24px 0 18px;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 1rem;
+}
+
+.searchButton {
+  padding: 0 18px;
+  border: none;
+  border-radius: 12px;
+  background: #1f1f1f;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.categoryNav {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 24px;
+}
+
+.category,
+.categoryActive {
+  white-space: nowrap;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.category {
+  color: #333;
+  background: #f3f3f3;
+}
+
+.categoryActive {
+  color: #fff;
+  background: #1f1f1f;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #e6e1d8;
+  border-radius: 18px;
+  padding: 18px;
+  background: #fffdf8;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.cardHeader {
+  margin-bottom: 10px;
+}
+
+.categoryLabel {
+  display: inline-block;
+  font-size: 0.78rem;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #efe5cf;
+  color: #6f501b;
+  font-weight: 700;
+}
+
+.cardTitle {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+}
+
+.cardSummary {
+  margin: 0;
+  color: #555;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.tag {
+  font-size: 0.78rem;
+  color: #666;
+  background: #f4f4f4;
+  padding: 4px 8px;
+  border-radius: 999px;
+}
+
+.error {
+  color: #b00020;
+}
+
+.empty {
+  color: #666;
+  padding: 24px 0;
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding: 24px 14px 56px;
+  }
+
+  .title {
+    font-size: 1.8rem;
+  }
+
+  .searchBox {
+    flex-direction: column;
+  }
+
+  .clearSearch {
+    display: inline-block;
+    margin: -6px 0 18px;
+    color: #6f501b;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+  } 
+  
+  .searchButton {
+    height: 44px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

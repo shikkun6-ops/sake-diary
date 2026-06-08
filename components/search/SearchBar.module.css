@@ -1,0 +1,85 @@
+.searchBar {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  margin: 16px 0 20px;
+}
+
+.inputWrap {
+  position: relative;
+  flex: 1;
+}
+
+.icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1rem;
+  opacity: 0.65;
+}
+
+.input {
+  width: 100%;
+  height: 46px;
+  padding: 0 42px 0 42px;
+  border: 1px solid #ddd;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  background: #fff;
+  color: #222;
+  outline: none;
+}
+
+.input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.input:focus {
+  border-color: #8a5a44;
+  box-shadow: 0 0 0 3px rgba(138, 90, 68, 0.14);
+}
+
+.clearButton {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  border: none;
+  border-radius: 50%;
+  background: #eee;
+  color: #555;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.searchButton {
+  min-width: 72px;
+  height: 46px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 999px;
+  background: #2f1f1b;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.searchButton:hover {
+  opacity: 0.88;
+}
+
+@media (max-width: 520px) {
+  .searchBar {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .searchButton {
+    width: 100%;
+  }
+}

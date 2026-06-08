@@ -1,0 +1,131 @@
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 56px;
+}
+
+/* ヘッダー */
+.header {
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0 0 6px;
+  font-size: 2rem;
+}
+
+.type {
+  margin: 0 0 6px;
+  color: #666;
+}
+
+.brewery {
+  color: #333;
+  text-decoration: underline;
+}
+
+/* セクション */
+.section {
+  margin-top: 24px;
+}
+
+.sectionTitle {
+  margin-bottom: 12px;
+}
+
+/* 説明 */
+.description {
+  color: #444;
+  line-height: 1.7;
+}
+
+/* フッター */
+.footer {
+  margin-top: 28px;
+}
+
+.back {
+  text-decoration: none;
+  color: #333;
+}
+
+.breweryLinkArea {
+  margin-top: 20px;
+}
+
+.breweryLink {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #7c2d12;
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.breweryLink:hover {
+  opacity: 0.85;
+}
+
+.learnSection {
+  margin-top: 32px;
+}
+
+.learnList {
+  display: grid;
+  gap: 12px;
+}
+
+.learnCard {
+  display: block;
+  padding: 14px 16px;
+  border: 1px solid #e6e1d8;
+  border-radius: 14px;
+  background: #fffdf8;
+  color: inherit;
+  text-decoration: none;
+}
+
+.learnCategory {
+  display: inline-block;
+  margin-bottom: 6px;
+  color: #8a6a2f;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.learnTitle {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 1rem;
+}
+
+.learnSummary {
+  display: block;
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.breweryName {
+  margin: 8px 0 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.sakeInfoLine {
+  line-height: 1.8;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.imageUrlLine {
+  margin-top: 12px;
+}
+
+.imageUrlLink {
+  display: inline-block;
+  font-size: 14px;
+  text-decoration: underline;
+}
