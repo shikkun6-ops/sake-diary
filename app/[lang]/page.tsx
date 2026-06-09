@@ -112,7 +112,7 @@ export default async function Home({ params }: LangPageProps) {
         <header className={styles.header}>
           <div>
             <Image
-              src="/images/logo.png"
+              src="/images/sign.png"
               alt="Sake Diary"
               className={styles.logo}
               width={100}
